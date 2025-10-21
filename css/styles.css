@@ -1,0 +1,131 @@
+/* Color Palette
+#D4D4DD - color 1
+#979EBA - color 2
+#7F8AA9 - color 3
+#A2A0B5 - color 4
+*/
+
+/* Global styles 
+------------------------------------*/
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after { 
+    box-sizing:inherit;
+}
+
+body {
+    background: white;
+    font-family: "Funnel Display", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+}
+
+h1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 1.6em;
+
+}
+
+h2 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+header h1, header h2 {
+    margin: 0;
+}
+
+h3, h4 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 0.9em;
+}
+
+.profile-img {
+
+    /* Old profile image formatting
+    width: 300px;
+    border-radius:50%;
+    float: left;
+    */
+
+    margin-right: 30px;
+}
+
+.header-bg {
+    height: 600px;
+    background: linear-gradient(rgba(212,212,221,0.75), rgb(212,212,221,1)), url('../photo_home.jpg') no-repeat center/cover;
+}
+
+.fixed {
+    position: fixed;
+}
+
+/* Header & Footer 
+------------------------------------*/
+
+header {
+    background: rgb(212, 212, 221);
+}
+
+.footer {
+    background: #A2A0B5;
+    text-align: center;
+}
+
+.content-wrap {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 50px;
+    overflow: hidden;
+}
+
+.contact-info a {
+    padding: 10px; 
+    display: inline-block;
+}
+
+.column-narrow {
+    width: 30%;
+    padding-right: 3%;
+    min-height: 175px;
+}
+
+.column-wide {
+    width: 70%;
+    float: left;
+    min-height: 225px;
+}
+
+/* Work Experience
+------------------------------------*/
+
+.work {
+    background: #979EBA; 
+}
+
+
+/* Education
+------------------------------------*/
+
+.education {
+    background: #7F8AA9;
+}
